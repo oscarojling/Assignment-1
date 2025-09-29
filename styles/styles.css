@@ -57,7 +57,7 @@ img {
   font-size: 2rem;
   font-weight: 600;
   border: 3px solid transparent;
-  transition: all linear 0.5s;
+  transition: all ease 0.5s;
 }
 
 .navbar a:hover {
