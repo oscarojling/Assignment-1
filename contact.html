@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact</title>
+    <link rel="stylesheet" href="./styles/styles.css" />
+    <link rel="stylesheet" href="./styles/typography.css" />
+  </head>
+  <body>
+    <header>
+      <div class="site-header">
+        <h1>Contact me!</h1>
+        <nav class="navbar">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="artists.html">Most played</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main class="main contact-page">
+      <div class="contact-intro">
+        <img
+          src="./Images/Contact.jpg"
+          alt="Picture of me"
+          height="500px"
+          width="auto"
+        />
+        <h2>Send me your favorite DJ:s!</h2>
+        <div>Write your favorite dj:s and their best songs!</div>
+      </div>
+      <form
+        action="mailto:someone@gmail.com"
+        subject="Favorite DJs"
+        method="POST"
+        enctype="text/plain"
+        class="user-information"
+      >
+        <fieldset>
+          <legend>Write your mail and submit a message!</legend>
+          <div class="user-input">
+            <label for="email">Write your email</label>
+            <input
+              type="email"
+              name="email"
+              id="email"
+              placeholder="Enter your email"
+              required
+            />
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Write a message!</legend>
+          <div class="user-input">
+            <label for="description"
+              >Write your favorite DJ:s and songs here</label
+            >
+            <textarea name="description" id="description" required></textarea>
+          </div>
+        </fieldset>
+        <button class="btn">Submit</button>
+      </form>
+    </main>
+    <footer class="footer">
+      <p class="footer-content">&copy; Oscar 2025</p>
+    </footer>
+  </body>
+</html>

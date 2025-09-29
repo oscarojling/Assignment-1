@@ -1,0 +1,190 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  font-family: "DM Sans", sans-serif;
+}
+
+html {
+  height: 100vh;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-image: url(../Images/background.jpg);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+}
+
+.main {
+  padding: 2rem;
+  flex: 1;
+}
+
+.site-header {
+  color: #fff;
+  font-size: 2rem;
+  background-color: #1ed760;
+  display: flex;
+  padding: 1rem;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 100%;
+  flex-wrap: wrap;
+}
+
+.navbar ul  {
+  display: flex;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  gap: 1rem;
+}
+
+.navbar ul a {
+  display: block;
+  text-decoration: none;
+  color: #fff;
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 600;
+  border: 3px solid transparent;
+  transition: all linear 0.5s;
+}
+
+.navbar a:hover {
+  border-bottom: 3px solid white;
+}
+
+.navbar a.active {
+  color: #121212;
+}
+
+.contact-page {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  padding: 2rem;
+  gap: 1rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.artists-page {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.artists-page img:hover {
+  transform: scale(1.2);
+}
+
+.artists-page .profile {
+  width: 30%;
+}
+
+.profile-intro {
+  background-color: #1ed760;
+  color: #fff;
+  border-radius: 16px;
+  padding: 2rem;
+  margin-top: 16px;
+
+  h2 {
+    font-size: 2rem;
+  }
+}
+
+.contact-intro {
+  border-radius: 10px;
+  text-align: center;
+  color: #fff;
+  background-color: #1ed760;
+  padding: 2rem;
+
+  h2 {
+    font-size: 2rem;
+  }
+}
+
+.footer {
+  background-color: #1ed760;
+  padding: 24px;
+  width: 100%;
+}
+
+.footer-content {
+  color: #fff;
+  text-align: center;
+  font-size: 2rem;
+}
+
+fieldset {
+  border-radius: 10px;
+  margin-bottom: 16px;
+}
+
+.user-information {
+  border-radius: 10px;
+  background-color: #1ed760;
+  color: #fff;
+  padding: 16px;
+  margin-top: 24px;
+}
+
+.user-input {
+  margin-bottom: 8px;
+  display: flex;
+  flex-direction: column;
+}
+
+.btn {
+  background: royalblue;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: darkblue;
+}
+
+@media screen and (max-width: 768px) {
+  header {
+    position: sticky;
+    top: 0;
+  }
+
+  .site-header {
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    text-align: center;
+  }
+  header .navbar ul {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+
+  header .navbar a {
+    font-size: 1.3rem;
+  }
+
+  .artists-page .profile {
+    width: 100%;
+  }
+}
