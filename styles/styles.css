@@ -41,7 +41,7 @@ img {
   flex-wrap: wrap;
 }
 
-.navbar ul  {
+.navbar ul {
   display: flex;
   list-style-type: none;
   margin: 0;
@@ -81,13 +81,17 @@ img {
 .artists-page {
   display: flex;
   flex-wrap: wrap;
-  gap: 1rem;
+  gap: 3rem;
   justify-content: center;
   align-items: center;
 }
 
-.artists-page img:hover {
-  transform: scale(1.2);
+.artists-page .profile {
+  transition: 0.5s ease;
+}
+
+.artists-page .profile:hover {
+  transform: scale(1.1);
 }
 
 .artists-page .profile {
